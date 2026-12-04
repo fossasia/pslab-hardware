@@ -21,7 +21,7 @@ Front Side                        | Back Side
 | POWER (SW3) | With the board powered by a battery, press once to turn it on, or press twice within one second to turn it off. |
 | Battery LEDs (D10–D13) | The four white LEDs beside the battery connector show the charge level. When all four are steadily lit, the battery is fully charged. |
 
-See the [PSLab bootloader](https://github.com/fossasia/pslab-bootloader) for firmware flashing instructions.
+See the [V6 firmware flashing guide](https://docs.pslab.io/hardware/flashing/#pslab-v6) for setup and flashing steps.
 
 ## Pin-outs
 - Find the pin-out diagram of PSLab V6 [here](docs/pin_layouts/PSLab_Pin_Layout.pdf)!
